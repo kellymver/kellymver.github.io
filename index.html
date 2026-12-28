@@ -3,116 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Kelly Vermandere, MPH — healthcare technology, epidemiology, health informatics, analytics, and independent projects.">
+<meta name="description" content="Kelly Vermandere, MPH — epidemiology, healthcare technology, informatics, and healthcare research program management.">
 <title>Kelly Vermandere, MPH</title>
-<style>:root {
-  color-scheme: light dark;
-  --bg: #fdfcf9; --surface: #ffffff; --ink: #172c36; --body: #344b55;
-  --muted: #52666e; --accent: #166b69; --rule: #d9e2df; --soft: #eaf3ef;
-  --focus: #167d77; --serif: Georgia, 'Times New Roman', serif; --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
-}
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #132126; --surface: #192a30; --ink: #e5f0ed; --body: #d1dfdf; --muted: #a8bcbf; --accent: #83d3c7; --rule: #395056; --soft: #203c3d; --focus: #83d3c7; }
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--bg); color: var(--body); font: 16px/1.7 var(--sans); min-height: 100vh; display: flex; flex-direction: column; }
-a { color: var(--accent); text-underline-offset: .22em; }
-a:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; border-radius: 2px; }
-.skip { position: absolute; left: 1rem; top: -100px; background: var(--surface); padding: .5rem 1rem; z-index: 100; }
-.skip:focus { top: 1rem; }
-.site-header { background: var(--surface); border-bottom: 1px solid var(--rule); }
-.header-inner, .site-main, .footer-inner { max-width: 1120px; margin: 0 auto; padding-left: 32px; padding-right: 32px; width: 100%; }
-.header-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 36px; padding-top: 22px; padding-bottom: 12px; }
-.wordmark { text-decoration: none; color: var(--ink); font-family: var(--serif); font-size: 23px; letter-spacing: -.6px; line-height: 1.2; white-space: nowrap; }
-.wordmark span { font-weight: 700; }
-.wordmark small { font: 11px var(--sans); letter-spacing: 1px; margin-left: 8px; color: var(--muted); }
-nav { display: flex; gap: 4px 20px; align-items: center; flex-wrap: wrap; }
-nav a { color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 600; padding: 8px 0; border-bottom: 2px solid transparent; }
-nav a:hover, nav a[aria-current="page"] { color: var(--accent); border-bottom-color: var(--accent); }
-.site-main { flex: 1; padding-top: 54px; padding-bottom: 72px; }
-.hero { display: grid; grid-template-columns: minmax(0,1.85fr) minmax(240px,1fr); gap: 64px; align-items: center; padding-bottom: 46px; border-bottom: 1px solid var(--rule); }
-.eyebrow { color: var(--accent); font-size: 12px; letter-spacing: .115em; text-transform: uppercase; font-weight: 700; margin: 0 0 12px; }
-h1,h2,h3 { color: var(--ink); line-height: 1.2; font-family: var(--serif); font-weight: 500; margin-top: 0; }
-h1 { font-size: clamp(38px, 5.1vw, 61px); letter-spacing: -.035em; margin-bottom: 20px; }
-h2 { font-size: 29px; letter-spacing: -.02em; margin: 0 0 14px; }
-h3 { font-size: 22px; margin: 0 0 9px; }
-p { margin-top: 0; margin-bottom: 16px; }
-.lead { font-size: 19px; line-height: 1.6; max-width: 690px; }
-.hero-side { border-left: 2px solid var(--accent); padding-left: 24px; }
-.hero-side h2 { font-size: 22px; }
-.hero-side ul { list-style: none; padding: 0; margin: 0; }
-.hero-side li { color: var(--muted); font-size: 15px; margin: 8px 0; }
-.button-link { display: inline-block; padding: 9px 17px; border: 1px solid var(--accent); color: var(--accent); text-decoration: none; border-radius: 4px; font-weight: 650; font-size: 14px; }
-.button-link:hover { background: var(--soft); }
-.section { margin-top: 40px; }
-.section-intro { margin-bottom: 22px; }
-.card-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
-.topic-card, .project-card { border: 1px solid var(--rule); border-top: 3px solid var(--accent); border-radius: 5px; padding: 24px; background: var(--surface); }
-.topic-card { text-decoration: none; display: flex; flex-direction: column; min-height: 175px; transition: background .15s ease, border-color .15s ease; }
-.topic-card:hover { background: var(--soft); border-color: var(--accent); }
-.topic-card p { color: var(--body); font-size: 15px; flex: 1; }
-.card-link { font-size: 13px; font-weight: 650; }
-.page-heading { border-bottom: 1px solid var(--rule); padding-bottom: 24px; margin-bottom: 36px; }
-.page-heading h1 { font-size: clamp(37px,4.6vw,52px); margin-bottom: 12px; }
-.page-heading p { max-width: 730px; margin-bottom: 0; font-size: 18px; }
-.project-grid { display: grid; gap: 18px; grid-template-columns: repeat(2,minmax(0,1fr)); }
-.project-card p:last-child { margin-bottom: 0; }
-.status { display: inline-block; background: var(--soft); color: var(--accent); font-size: 12px; font-weight: 650; padding: 4px 9px; border-radius: 4px; margin-bottom: 14px; }
-.detail { font-size: 14px; color: var(--muted); }
-.entry-list { max-width: 850px; }
-.entry { padding: 20px 0; border-bottom: 1px solid var(--rule); }
-.entry h3 { margin: 0 0 8px; }
-.entry p { margin: 0; }
-.site-footer { border-top: 1px solid var(--rule); background: var(--surface); font-size: 13px; color: var(--muted); }
-.footer-inner { display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; padding-top: 22px; padding-bottom: 22px; }
-.site-footer a { color: var(--muted); }
-@media (max-width: 760px) {
-  .header-inner, .site-main, .footer-inner { padding-left: 22px; padding-right: 22px; }
-  .header-inner { gap: 14px; }
-  nav { gap: 2px 14px; width: 100%; }
-  nav a { font-size: 13px; padding: 5px 0; }
-  .site-main { padding-top: 35px; padding-bottom: 44px; }
-  .hero { grid-template-columns: 1fr; gap: 24px; padding-bottom: 32px; }
-  .hero-side { padding-left: 18px; }
-  .card-grid, .project-grid { grid-template-columns: 1fr; gap: 14px; }
-  .topic-card { min-height: auto; }
-  .section { margin-top: 30px; }
-  .footer-inner { flex-direction: column; gap: 6px; }
-}
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
-
-/* One-page public landing page. */
-.header-inner { justify-content: space-between; padding-bottom:20px; }
-.site-main { max-width:1000px; padding-top:56px; }
-.hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(220px,280px); gap:42px; align-items:center; padding-bottom:36px; }
-.hero-copy { min-width:0; }
-.portrait { margin:0; width:100%; max-width:280px; justify-self:end; }
-.portrait img { display:block; width:100%; height:auto; border-radius:10px; }
-.hero .lead { max-width:770px; }
-.hero p:not(.eyebrow) { max-width:780px; }
-.hero h1 { max-width:880px; font-size:clamp(36px,4.7vw,54px); }
-.social-links { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
-.topic-card { min-height:0; cursor:default; }
-.topic-card:hover { background:var(--surface); border-color:var(--rule); border-top-color:var(--accent); }
-.topic-card p { margin:0; }
-.section-intro { max-width:780px; }
-.work-list { display:grid; grid-template-columns:1fr; border-top:1px solid var(--rule); }
-.work-entry { padding:22px 0; border-bottom:1px solid var(--rule); max-width:100%; }
-.work-entry h3 { margin:0 0 8px; }
-.work-entry p:not(.work-context) { margin:0; max-width:850px; font-size:15px; }
-.work-context { color:var(--muted); font-size:13px; font-weight:650; margin:0 0 5px; }
-.work-link { display:inline-block; font-size:14px; font-weight:650; margin-top:10px; }
-section[id], #contact { scroll-margin-top:24px; }
-@media (max-width:760px) { .hero { grid-template-columns:1fr; gap:24px; } .portrait { justify-self:center; max-width:min(280px,100%); } .site-main { padding-top:34px; } .header-inner nav { width:auto; } .wordmark { font-size:21px; } .header-inner { gap:12px; } }
-</style>
+<link rel="stylesheet" href="/style.css">
+<script>if(location.hash==="#work")location.replace("/work/");else if(location.hash==="#projects")location.replace("/projects/");</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="header-inner">
-    <a class="wordmark" href="#main">Kelly <span>Vermandere</span><small>MPH</small></a>
-    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#work">Selected Work</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <a class="wordmark" href="/">Kelly <span>Vermandere</span><small>MPH</small></a>
+    <nav aria-label="Main navigation"><a href="/" aria-current="page">About</a><a href="/work/">Selected Work</a><a href="/projects/">Future Projects</a><a href="/#contact">Contact</a></nav>
   </div>
 </header>
 <main id="main" class="site-main">
@@ -124,56 +25,10 @@ section[id], #contact { scroll-margin-top:24px; }
     <p>My background includes academic research at Johns Hopkins University and work in state and federal public health. My interests include healthcare interoperability, real-world evidence, healthcare analytics, digital health, and AI-enabled healthcare solutions.</p>
     <div id="contact" class="social-links">
       <a class="button-link" href="https://www.linkedin.com/in/kelly-vermandere/">LinkedIn ↗</a>
-      <a class="button-link" href="https://github.com/kellymver">GitHub ↗</a>
       <a class="button-link" href="mailto:kellymver+portfolio@gmail.com?subject=Portfolio%20Inquiry">Email</a>
     </div>
     </div>
-    <figure class="portrait"><img src="portrait.jpg" width="817" height="971" alt="Kelly Vermandere outdoors beneath cherry blossoms" decoding="async"></figure>
-  </section>
-  <section id="work" class="section" aria-labelledby="work-heading">
-    <h2 id="work-heading">Selected Work</h2>
-    <p class="section-intro">Highlights from my work in healthcare research, public health, and data-driven decision-making.</p>
-    <div class="work-list">
-      <article class="work-entry">
-        <p class="work-context">Johns Hopkins University</p>
-        <h3>Healthcare AI Research &amp; Program Management</h3>
-        <p>Coordinate interdisciplinary research programs that bring engineering and healthcare together, supporting research funding, project milestones, and collaboration across technical and clinical teams.</p>
-      </article>
-      <article class="work-entry">
-        <p class="work-context">Georgia Department of Public Health</p>
-        <h3>COVID-19 Surveillance &amp; Reporting</h3>
-        <p>Supported statewide surveillance across more than 2,200 K–12 schools through R-based reporting, surveillance data quality review, and coordination with health districts and education partners.</p>
-      </article>
-      <article class="work-entry">
-        <p class="work-context">Georgia Department of Public Health · CDC collaboration</p>
-        <h3>Real-World Diagnostic Evaluation</h3>
-        <p>Co-authored a study of self-administered COVID-19 antigen testing involving 1,347 participants. My contributions included longitudinal data cleaning, record linkage, and integration of testing, laboratory, and survey data. The study highlighted challenges with adherence to repeated testing.</p>
-        <a class="work-link" href="https://pubmed.ncbi.nlm.nih.gov/36457114/">Read the publication in <i>Virology Journal</i> (2022) ↗</a>
-      </article>
-      <article class="work-entry">
-        <p class="work-context">Georgia Department of Public Health</p>
-        <h3>Rural–Urban COVID-19 Mortality Analysis</h3>
-        <p>Compared COVID-19 mortality trends across metropolitan and nonmetropolitan Georgia counties during March–December 2020. Average monthly mortality rates in nonmetropolitan counties were more than twice those in metropolitan counties. The study was selected as a 2021 Council of State and Territorial Epidemiologists (CSTE) conference award finalist.</p>
-        <a class="work-link" href="https://studio.m-anage.com/cste/2021/meetingapp.cgi/Paper/14968">View the CSTE 2021 conference abstract ↗</a>
-        <br><a class="work-link" href="https://www.gapha.org/wp-content/uploads/2022/10/Abstract-Writing_GPHA_Oct-2022_Drenzek-compressed-1.pdf#page=25">View the abstract in the Georgia DPH presentation ↗</a>
-      </article>
-      <article class="work-entry">
-        <p class="work-context">Emory University</p>
-        <h3>Colorectal Cancer Prevention Research</h3>
-        <p>Conducted a secondary analysis of randomized clinical trial data to evaluate the effects of calcium and vitamin D supplementation on biomarkers of gut barrier function in patients with colon adenomas. Published as first author.</p>
-        <a class="work-link" href="https://pubmed.ncbi.nlm.nih.gov/33229339/">Read the publication in <i>Cancer Prevention Research</i> (2021) ↗</a>
-      </article>
-    </div>
-  </section>
-  <section id="projects" class="section" aria-labelledby="projects-heading">
-    <h2 id="projects-heading">Future Projects</h2>
-    <p class="section-intro">One of my goals for 2027 is to deepen my technical expertise, stay curious, and explore how data and technology can address complex healthcare challenges. This portfolio will document that journey through independent projects across four areas.</p>
-    <div class="card-grid">
-      <article class="topic-card"><h3>Health Informatics</h3><p>Exploring healthcare interoperability, FHIR, HL7, and EHR integration.</p></article>
-      <article class="topic-card"><h3>Healthcare Analytics</h3><p>Real-world data, health economics, claims, and healthcare utilization.</p></article>
-      <article class="topic-card"><h3>Population Health</h3><p>Health equity, rural healthcare access, and public health surveillance.</p></article>
-      <article class="topic-card"><h3>Health Tech &amp; AI</h3><p>Digital health products, clinical workflows, and applied artificial intelligence.</p></article>
-    </div>
+    <figure class="portrait"><img src="/portrait.jpg" width="817" height="971" alt="Kelly Vermandere outdoors beneath cherry blossoms" decoding="async"></figure>
   </section>
 </main>
 <footer class="site-footer">
