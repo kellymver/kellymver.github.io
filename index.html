@@ -85,16 +85,19 @@ p { margin-top: 0; margin-bottom: 16px; }
 /* One-page public landing page. */
 .header-inner { justify-content: space-between; padding-bottom:20px; }
 .site-main { max-width:1000px; padding-top:56px; }
-.hero { display:block; padding-bottom:36px; }
+.hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(220px,280px); gap:42px; align-items:center; padding-bottom:36px; }
+.hero-copy { min-width:0; }
+.portrait { margin:0; width:100%; max-width:280px; justify-self:end; }
+.portrait img { display:block; width:100%; height:auto; border-radius:10px; }
 .hero .lead { max-width:770px; }
 .hero p:not(.eyebrow) { max-width:780px; }
-.hero h1 { max-width:880px; }
+.hero h1 { max-width:880px; font-size:clamp(36px,4.7vw,54px); }
 .social-links { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
 .topic-card { min-height:0; cursor:default; }
 .topic-card:hover { background:var(--surface); border-color:var(--rule); border-top-color:var(--accent); }
 .topic-card p { margin:0; }
 .section-intro { max-width:780px; }
-@media (max-width:760px) { .site-main { padding-top:34px; } .header-inner nav { width:auto; } .wordmark { font-size:21px; } .header-inner { gap:12px; } }
+@media (max-width:760px) { .hero { grid-template-columns:1fr; gap:24px; } .portrait { justify-self:center; max-width:min(280px,100%); } .site-main { padding-top:34px; } .header-inner nav { width:auto; } .wordmark { font-size:21px; } .header-inner { gap:12px; } }
 </style>
 </head>
 <body>
@@ -107,6 +110,7 @@ p { margin-top: 0; margin-bottom: 16px; }
 </header>
 <main id="main" class="site-main">
   <section class="hero" aria-labelledby="about-heading">
+    <div class="hero-copy">
     <p class="eyebrow">Healthcare Technology · Epidemiology · Informatics</p>
     <h1 id="about-heading">Connecting healthcare, data, and technology.</h1>
     <p class="lead">I'm an epidemiologist and healthcare research program manager working at the intersection of healthcare, data, research, and technology.</p>
@@ -115,6 +119,8 @@ p { margin-top: 0; margin-bottom: 16px; }
       <a class="button-link" href="https://www.linkedin.com/in/kelly-vermandere/">LinkedIn ↗</a>
       <a class="button-link" href="https://github.com/kellymver">GitHub ↗</a>
     </div>
+    </div>
+    <figure class="portrait"><img src="portrait.jpg" width="817" height="971" alt="Kelly Vermandere outdoors beneath cherry blossoms" decoding="async"></figure>
   </section>
   <section class="section" aria-labelledby="projects-heading">
     <h2 id="projects-heading">Future Projects</h2>
