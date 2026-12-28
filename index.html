@@ -97,6 +97,13 @@ p { margin-top: 0; margin-bottom: 16px; }
 .topic-card:hover { background:var(--surface); border-color:var(--rule); border-top-color:var(--accent); }
 .topic-card p { margin:0; }
 .section-intro { max-width:780px; }
+.work-list { display:grid; grid-template-columns:1fr; border-top:1px solid var(--rule); }
+.work-entry { padding:22px 0; border-bottom:1px solid var(--rule); max-width:100%; }
+.work-entry h3 { margin:0 0 8px; }
+.work-entry p:not(.work-context) { margin:0; max-width:850px; font-size:15px; }
+.work-context { color:var(--muted); font-size:13px; font-weight:650; margin:0 0 5px; }
+.work-link { display:inline-block; font-size:14px; font-weight:650; margin-top:10px; }
+section[id], #contact { scroll-margin-top:24px; }
 @media (max-width:760px) { .hero { grid-template-columns:1fr; gap:24px; } .portrait { justify-self:center; max-width:min(280px,100%); } .site-main { padding-top:34px; } .header-inner nav { width:auto; } .wordmark { font-size:21px; } .header-inner { gap:12px; } }
 </style>
 </head>
@@ -105,28 +112,61 @@ p { margin-top: 0; margin-bottom: 16px; }
 <header class="site-header">
   <div class="header-inner">
     <a class="wordmark" href="#main">Kelly <span>Vermandere</span><small>MPH</small></a>
-    <nav aria-label="Main navigation"><a href="#main" aria-current="page">About</a></nav>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#work">Selected Work</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
 <main id="main" class="site-main">
-  <section class="hero" aria-labelledby="about-heading">
+  <section id="about" class="hero" aria-labelledby="about-heading">
     <div class="hero-copy">
     <p class="eyebrow">Healthcare Technology · Epidemiology · Informatics</p>
     <h1 id="about-heading">Connecting healthcare, data, and technology.</h1>
-    <p class="lead">I'm an epidemiologist and healthcare research program manager working at the intersection of healthcare, data, research, and technology.</p>
-    <p>My professional background spans academic medicine, healthcare consulting, health services research, and state and federal public health. My interests include healthcare interoperability, real-world evidence, healthcare analytics, digital health, and AI-enabled healthcare solutions.</p>
-    <div class="social-links">
+    <p class="lead">I'm an epidemiologist and healthcare research program manager with experience spanning public health informatics, healthcare consulting, clinical research, and healthcare innovation.</p>
+    <p>My background includes academic research at Johns Hopkins University and work in state and federal public health. My interests include healthcare interoperability, real-world evidence, healthcare analytics, digital health, and AI-enabled healthcare solutions.</p>
+    <div id="contact" class="social-links">
       <a class="button-link" href="https://www.linkedin.com/in/kelly-vermandere/">LinkedIn ↗</a>
       <a class="button-link" href="https://github.com/kellymver">GitHub ↗</a>
     </div>
     </div>
     <figure class="portrait"><img src="portrait.jpg" width="817" height="971" alt="Kelly Vermandere outdoors beneath cherry blossoms" decoding="async"></figure>
   </section>
-  <section class="section" aria-labelledby="projects-heading">
+  <section id="work" class="section" aria-labelledby="work-heading">
+    <h2 id="work-heading">Selected Work</h2>
+    <p class="section-intro">Highlights from my work in healthcare research, public health, and data-driven decision-making.</p>
+    <div class="work-list">
+      <article class="work-entry">
+        <p class="work-context">Johns Hopkins University</p>
+        <h3>Healthcare AI Research &amp; Program Management</h3>
+        <p>Coordinate interdisciplinary research programs that bring engineering and healthcare together, supporting research funding, project milestones, and collaboration across technical and clinical teams.</p>
+      </article>
+      <article class="work-entry">
+        <p class="work-context">Georgia Department of Public Health</p>
+        <h3>COVID-19 Surveillance &amp; Reporting</h3>
+        <p>Supported statewide surveillance across more than 2,200 K–12 schools through R-based reporting, surveillance data quality review, and coordination with health districts and education partners.</p>
+      </article>
+      <article class="work-entry">
+        <p class="work-context">Georgia Department of Public Health · CDC collaboration</p>
+        <h3>Real-World Diagnostic Evaluation</h3>
+        <p>Co-authored a study of self-administered COVID-19 antigen testing involving 1,347 participants. My contributions included longitudinal data cleaning, record linkage, and integration of testing, laboratory, and survey data. The study highlighted challenges with adherence to repeated testing.</p>
+        <a class="work-link" href="https://pubmed.ncbi.nlm.nih.gov/36457114/">Read the publication in <i>Virology Journal</i> (2022) ↗</a>
+      </article>
+      <article class="work-entry">
+        <p class="work-context">Georgia Department of Public Health</p>
+        <h3>Rural–Urban COVID-19 Mortality Analysis</h3>
+        <p>Examined geographic differences in COVID-19 mortality in Georgia, exploring disparities between rural and urban populations. Co-authored a conference poster that was selected as an award finalist.</p>
+      </article>
+      <article class="work-entry">
+        <p class="work-context">Emory University</p>
+        <h3>Colorectal Cancer Prevention Research</h3>
+        <p>Conducted a secondary analysis of randomized clinical trial data to evaluate the effects of calcium and vitamin D supplementation on biomarkers of gut barrier function in patients with colon adenomas. Published as first author.</p>
+        <a class="work-link" href="https://pubmed.ncbi.nlm.nih.gov/33229339/">Read the publication in <i>Cancer Prevention Research</i> (2021) ↗</a>
+      </article>
+    </div>
+  </section>
+  <section id="projects" class="section" aria-labelledby="projects-heading">
     <h2 id="projects-heading">Future Projects</h2>
     <p class="section-intro">One of my goals for 2027 is to deepen my technical expertise, stay curious, and explore how data and technology can address complex healthcare challenges. This portfolio will document that journey through independent projects across four areas.</p>
     <div class="card-grid">
-      <article class="topic-card"><h3>Health Informatics</h3><p>Healthcare interoperability, FHIR, HL7, and EHR integration.</p></article>
+      <article class="topic-card"><h3>Health Informatics</h3><p>Exploring healthcare interoperability, FHIR, HL7, and EHR integration.</p></article>
       <article class="topic-card"><h3>Healthcare Analytics</h3><p>Real-world data, health economics, claims, and healthcare utilization.</p></article>
       <article class="topic-card"><h3>Population Health</h3><p>Health equity, rural healthcare access, and public health surveillance.</p></article>
       <article class="topic-card"><h3>Health Tech &amp; AI</h3><p>Digital health products, clinical workflows, and applied artificial intelligence.</p></article>
